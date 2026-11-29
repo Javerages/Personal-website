@@ -260,8 +260,8 @@
       const messages = document.getElementById('chat-messages');
       document.getElementById('year').textContent = new Date().getFullYear();
       const apiOptions = {
-        expectedInputs: [{ type: 'text', languages: ['en', 'fr', 'nl', 'de'] }],
-        expectedOutputs: [{ type: 'text', languages: ['en', 'fr', 'nl', 'de'] }]
+        expectedInputs: [{ type: 'text', languages: ['en', 'fr', 'de'] }],
+        expectedOutputs: [{ type: 'text', languages: ['en', 'fr', 'de'] }]
       };
       let sessionPromise = null;
       let busy = false;
@@ -279,7 +279,8 @@
         eessi: 'Since September 2024, Jeroen has supported EESSI-CIIV2, an international health-services application for coordinating cross-border exchange of financial claims. His work includes planning, priorities, risk management, team coaching, stakeholder collaboration, interoperability and compliance testing, and iterative production releases. Since 2025, his formal focus has been Scrum Master work.',
         skills: 'Professional strengths include facilitation, project leadership, stakeholder alignment, team coaching, Scrum, requirements and service design, functional and business analysis, product management and support, business process management, dynamic case management, BPMN and holistic problem solving. Platforms and tools include Microsoft/.NET, Appian, OpenText Case360, the Red Hat process engine and Power BI. AI and LLM tools include LLMOps, deterministic LLM programming, GitHub Copilot, Google Gemini, OpenAI and Anthropic.',
         languages: 'The LinkedIn profile lists Dutch as native or bilingual, English as full professional, French as professional working, and German as elementary proficiency.',
-        education: 'Jeroen completed a Master in Business Administration (Bedrijfskunde) at Vrije Universiteit Brussel from 2020 to 2022 through evening study while employed by Devoteam and assigned to RIZIV-INAMI. He earned a Bachelor in Electronics-ICT at UC Leuven-Limburg from 2012 to 2015.',
+        education: 'Jeroen completed a Master in Business Administration (Bedrijfskunde) at Vrije Universiteit Brussel from 2020 to 2022 through evening study while employed by Devoteam and assigned to RIZIV-INAMI. He chose management studies to understand how different parts of a business work, where their needs come from, and how to connect those needs with technology. His IT support role had shown him the value of understanding how to support people in functions such as finance and legal. The programme also taught him evidence-based approaches to improving business processes. He earned a Bachelor in Electronics-ICT at UC Leuven-Limburg from 2012 to 2015.',
+        solmon: 'During his February–June 2015 internship at Belgium Campus in South Africa, Jeroen worked on Solmon (Solar Monitoring), a low-cost monitoring system for solar installations in rural areas. FUNAE had approached Belgium Campus to explore a cheaper and more reliable way to monitor these systems. Jeroen helped develop a device that monitored solar-system data, including battery state of charge, voltage and current, so FUNAE could provide better service at lower cost. The wider system was designed for remote monitoring of solar equipment in rural locations and was installed in Mozambique. Keep the distinction clear: the internship was in South Africa, while the deployment mentioned in project sources was in Mozambique.',
         credentials: 'The CV lists Devoteam AI Level 2 – Developer (June 2026), Devoteam GenAI Level 1 (July 2024), ECBA (March 2024), Certified Scrum Product Owner (Scrum.org, September 2020) and Ultimate BPMN Bootcamp (October 2019). The LinkedIn certification export marks Appian Certified Senior Developer expired December 2025, Appian Developer Level 2 expired October 2022, Certified ScrumMaster expired October 2026 and VCA-VOL expired January 2024; these are omitted from the public CV.',
         community: 'Jeroen is an instructor with Scouts en Gidsen Vlaanderen. He supports and trains new and experienced Scouts through animator and head-animator courses and completed training to become a Gilwell instructor.'
       };
@@ -296,6 +297,7 @@
           [/eessi|ciiv|cross.?border|international health/, () => chatbotKnowledge.eessi],
           [/established rights|shared service|financial process|claims for payment|supplier debts?/, () => chatbotKnowledge.establishedRights],
           [/solidarity|\bbsf\b|\bttr\b|reimbursement/, () => chatbotKnowledge.bsfTtr],
+          [/solmon|solar|funae|south africa|mozambique|internship|(?:\\bsa\\b.*internship)|(?:internship.*\\bsa\\b)/, () => chatbotKnowledge.solmon],
           [/education|study|studies|degree|master|bachelor|university|ucll|vub/, () => chatbotKnowledge.education],
           [/language|dutch|english|french|german/, () => chatbotKnowledge.languages],
           [/certif|credential|scrum master|pspo|ecba|appian certified|training/, () => chatbotKnowledge.credentials],
@@ -309,7 +311,7 @@
           const answer = getText();
           if (answer) return 'Offline portfolio answer: ' + answer;
         }
-        return 'I’m in offline portfolio mode, so I can answer from a limited set of information. Try asking about Eunom-e, EESSI-CIIV2, Established Rights, skills or education. I’m an automated assistant, not Jeroen.';
+        return 'I’m in offline portfolio mode, so I can answer from a limited set of information. Try asking about Eunom-e, EESSI-CIIV2, Solmon or the South Africa internship, management studies, skills or education. I’m an automated assistant, not Jeroen.';
       }
 
       function addMessage(text, who) {
