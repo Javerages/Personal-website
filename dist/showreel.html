@@ -25,6 +25,12 @@
     .youtube-mark{background:#d90019;color:#fff;font-size:20px}
     @media(max-width:700px){.personal-grid{grid-template-columns:1fr}.personal{padding-bottom:40px}}
     @media print{.personal-card{break-inside:avoid}}
+    .blog-mark{background:#35465c;color:#fff;font-size:24px;font-weight:800}
+    .twitch-mark{background:#6424bc;color:#fff;font-size:22px;font-weight:800}
+    .bluesky-mark{background:#0768ce;color:#fff;font-size:22px;font-weight:800}
+    .soundcloud-mark{background:#b73500;color:#fff;font-size:24px}
+    .soundcloud-card{grid-column:1/-1}
+    .soundcloud-player{display:block;width:100%;height:360px;border:0;border-radius:8px}
   </style>
 </head>
 <body>
@@ -60,8 +66,31 @@
           <p>An exploration app I built for Windows Phone and Android that sends you looking for points within a radius you choose.</p>
           <a href="https://cmeeapp.tumblr.com/">Explore the Cmee project</a>
         </article>
+        <article class="personal-card">
+          <span class="project-mark blog-mark" aria-hidden="true">t</span>
+          <h3>Blog</h3>
+          <p>Posts and personal projects on Tumblr.</p>
+          <a href="https://javerage.tumblr.com/" target="_blank" rel="noopener noreferrer">Read the blog</a>
+        </article>
+        <article class="personal-card">
+          <span class="project-mark twitch-mark" aria-hidden="true">T</span>
+          <h3>Twitch</h3>
+          <p>Find me on Twitch as JaverageGames.</p>
+          <a href="https://twitch.tv/javeragegames" target="_blank" rel="noopener noreferrer">Visit JaverageGames on Twitch</a>
+        </article>
+        <article class="personal-card">
+          <span class="project-mark bluesky-mark" aria-hidden="true">B</span>
+          <h3>Bluesky</h3>
+          <a href="https://bsky.app/profile/jeroenelsen.bsky.social" target="_blank" rel="noopener noreferrer">Find me on Bluesky</a>
+        </article>
+        <article class="personal-card soundcloud-card">
+          <span class="project-mark soundcloud-mark" aria-hidden="true">♫</span>
+          <h3>SoundCloud</h3>
+          <p>Listen to my tracks.</p>
+          <iframe class="soundcloud-player" title="Javerage’s SoundCloud tracks" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fjaverages&amp;auto_play=false" loading="lazy"></iframe>
+          <a href="https://soundcloud.com/javerages" target="_blank" rel="noopener noreferrer">Open my SoundCloud profile</a>
+        </article>
       </div>
-      <p class="social-links">More online: <a href="https://javerage.tumblr.com/" target="_blank" rel="noopener noreferrer">Blog</a> · <a href="https://twitch.tv/javeragegames" target="_blank" rel="noopener noreferrer">Twitch</a> · <a href="https://bsky.app/profile/jeroenelsen.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a> · <a href="https://soundcloud.com/javerages" target="_blank" rel="noopener noreferrer">SoundCloud</a></p>
     </section>
     <section class="contact"><h2>Have something cool to build together?</h2><a class="button" href="mailto:jeroen.elsen@outlook.be">Let’s talk</a></section>
   </main>
