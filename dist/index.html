@@ -363,7 +363,19 @@
           console.error('[Portfolio chatbot] Prompt API availability check failed:', error);
           throw error;
         }
-        if (availability === 'unavailable') throw new Error('Chrome reports that its on-device model is unavailable in this browser profile.');
+        if (availability === 'unavailable') {
+          console.warn('[Portfolio chatbot] Chrome returned "unavailable". The Prompt API does not provide a more specific reason; this usually means the device, browser profile, or requested session options are unsupported.');
+          console.info('[Portfolio chatbot] Requested session options:', apiOptions);
+          console.info('[Portfolio chatbot] Browser checks:', {
+            secureContext: window.isSecureContext,
+            promptApiExposed: 'LanguageModel' in window,
+            userAgent: navigator.userAgent,
+            hardwareConcurrency: navigator.hardwareConcurrency ?? 'not exposed',
+            deviceMemoryGB: navigator.deviceMemory ?? 'not exposed'
+          });
+          console.info('[Portfolio chatbot] For the model status and any download errors, open chrome://on-device-internals in Chrome.');
+          throw new Error('Chrome reports that its on-device model is unavailable in this browser profile.');
+        }
         status.textContent = availability === 'available' ? 'Local AI ready' : 'Preparing Chrome’s on-device model…';
         const portfolioFacts = document.querySelector('main').innerText;
         const supplementalFacts = Object.entries(chatbotKnowledge).map(([topic, facts]) => topic + ': ' + facts).join('\n');
