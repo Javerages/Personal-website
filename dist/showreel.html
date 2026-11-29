@@ -27,9 +27,11 @@
     @media print{.personal-card{break-inside:avoid}}
     .blog-mark{background:#35465c;color:#fff;font-size:24px;font-weight:800}
     .twitch-mark{background:#6424bc;color:#fff;font-size:22px;font-weight:800}
-    .bluesky-mark{background:#0768ce;color:#fff;font-size:22px;font-weight:800}
+    .bluesky-avatar{width:88px;height:88px;border-radius:50%;object-fit:cover}
+    .twitch-avatar{width:70px;height:70px;border-radius:50%;object-fit:cover}
     .soundcloud-mark{background:#b73500;color:#fff;font-size:24px}
     .soundcloud-card{grid-column:1/-1}
+    .youtube-card{grid-column:1/-1}
     .soundcloud-player{display:block;width:100%;height:360px;border:0;border-radius:8px}
   </style>
 </head>
@@ -46,42 +48,31 @@
     </section>
     <section class="approach" aria-label="How I work"><article><h2>Understand together</h2><p>Bring different perspectives into one shared picture of the challenge.</p></article><article><h2>Connect the levels</h2><p>Link abstract goals and constraints to concrete processes, decisions and designs.</p></article><article><h2>Move forward as a team</h2><p>Make next steps clear and help the people doing the work deliver them.</p></article></section>
     <section class="personal" aria-labelledby="personal-projects">
-      <h2 id="personal-projects">Personal projects</h2>
+      <h2 id="personal-projects">Personal projects &amp; socials</h2>
       <div class="personal-grid">
-        <article class="personal-card">
-          <span class="project-mark youtube-mark" aria-hidden="true">▶</span>
-          <h3>Personal YouTube channel</h3>
-          <p>Vlogs and personal video projects, linked from my blog.</p>
-          <a href="https://www.youtube.com/javeragemain" target="_blank" rel="noopener noreferrer">Visit Javerage’s personal channel</a>
-        </article>
-        <article class="personal-card">
-          <span class="project-mark youtube-mark" aria-hidden="true">▶</span>
-          <h3>Gaming YouTube channel</h3>
-          <p>Gaming videos and playthroughs on my Javerage Plays channel.</p>
-          <a href="https://www.youtube.com/javeragegames" target="_blank" rel="noopener noreferrer">Visit Javerage Plays</a>
-        </article>
         <article class="personal-card">
           <img class="project-mark" src="https://64.media.tumblr.com/avatar_d422b8972cfd_128.pnj" alt="" width="52" height="52" loading="lazy" referrerpolicy="no-referrer">
           <h3>Cmee</h3>
           <p>An exploration app I built for Windows Phone and Android that sends you looking for points within a radius you choose.</p>
-          <a href="https://cmeeapp.tumblr.com/">Explore the Cmee project</a>
+          <a href="https://cmeeapp.tumblr.com/" target="_blank" rel="noopener noreferrer">Explore the Cmee project</a>
         </article>
         <article class="personal-card">
           <span class="project-mark blog-mark" aria-hidden="true">t</span>
           <h3>Blog</h3>
           <p>Posts and personal projects on Tumblr.</p>
-          <a href="https://javerage.tumblr.com/" target="_blank" rel="noopener noreferrer">Read the blog</a>
+          <a href="https://jeroenelsen.tumblr.com/" target="_blank" rel="noopener noreferrer">Read the blog</a>
         </article>
         <article class="personal-card">
-          <span class="project-mark twitch-mark" aria-hidden="true">T</span>
+          <img class="project-mark bluesky-avatar" src="https://cdn.bsky.app/img/avatar/plain/did:plc:b4e5gtcjpad52wyciyls5vjy/bafkreibbanqhg3zowo45uhxmf7ozfwug2ftqp7ef4tvhzhvlp5oxhco6wy" alt="Jeroen Elsen’s Bluesky profile picture" width="88" height="88" loading="lazy" referrerpolicy="no-referrer">
+          <h3>Bluesky</h3>
+          <a href="https://bsky.app/profile/jeroenelsen.bsky.social" target="_blank" rel="noopener noreferrer">View Bluesky profile</a>
+          <a href="https://bsky.app/profile/jeroenelsen.bsky.social/post/3modrikvff22t" target="_blank" rel="noopener noreferrer">View the 4 × 3 post</a>
+        </article>
+        <article class="personal-card">
+          <img class="project-mark twitch-avatar" src="https://static-cdn.jtvnw.net/jtv_user_pictures/3ea50c7e-1ac1-4b3f-bb5d-50cd93285803-profile_image-70x70.png" alt="JaverageGames Twitch profile picture" width="70" height="70" loading="lazy" referrerpolicy="no-referrer">
           <h3>Twitch</h3>
           <p>Find me on Twitch as JaverageGames.</p>
           <a href="https://twitch.tv/javeragegames" target="_blank" rel="noopener noreferrer">Visit JaverageGames on Twitch</a>
-        </article>
-        <article class="personal-card">
-          <span class="project-mark bluesky-mark" aria-hidden="true">B</span>
-          <h3>Bluesky</h3>
-          <a href="https://bsky.app/profile/jeroenelsen.bsky.social" target="_blank" rel="noopener noreferrer">Find me on Bluesky</a>
         </article>
         <article class="personal-card soundcloud-card">
           <span class="project-mark soundcloud-mark" aria-hidden="true">♫</span>
@@ -89,6 +80,13 @@
           <p>Listen to my tracks.</p>
           <iframe class="soundcloud-player" title="Javerage’s SoundCloud tracks" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fjaverages&amp;auto_play=false" loading="lazy"></iframe>
           <a href="https://soundcloud.com/javerages" target="_blank" rel="noopener noreferrer">Open my SoundCloud profile</a>
+        </article>
+        <article class="personal-card youtube-card">
+          <span class="project-mark youtube-mark" aria-hidden="true">▶</span>
+          <h3>YouTube</h3>
+          <p>Personal vlogs and gaming videos.</p>
+          <a href="https://www.youtube.com/javeragemain" target="_blank" rel="noopener noreferrer">Javerage’s personal channel</a>
+          <a href="https://www.youtube.com/javeragegames" target="_blank" rel="noopener noreferrer">Javerage Plays gaming channel</a>
         </article>
       </div>
     </section>
