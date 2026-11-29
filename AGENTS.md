@@ -12,6 +12,8 @@
 
 ## Publishing
 
+- Treat a request to publish the portfolio as a single release to both the existing private ChatGPT Site (https://jeroen-elsen-portfolio.edgedplover9.chatgpt.site/) and GitHub Pages (https://javerages.github.io/Personal-website/) through the Javerages/Personal-website repository. Use one destination only when the user explicitly limits the release to it.
+- Publish the same intended portfolio changes to both destinations from the same reviewed files. Preserve each destination's hosting configuration and current audience. Verify both live releases and report the result for each.
 - Before publishing or updating any document, webpage, or other artifact, scan the exact files being uploaded for API keys, access tokens, passwords, private keys, and other secrets. Resolve any findings before uploading and avoid reproducing secret values in logs or reports. After publishing, check the destination copy when accessible.
 - Keep credentials out of browser code and static assets. Check the staged file list for local drafts, source materials, and other files outside the intended release.
 - GitHub Pages publishes from `main` and `/ (root)` in the private repository. Treat tracked files on `main` as potentially public. Keep the repository-root `index.html` as the entry page that forwards to `dist/index.html`.
