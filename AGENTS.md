@@ -1,3 +1,17 @@
-# Publishing
+# Portfolio project instructions
 
-Before publishing or updating any document, webpage, or other artifact, scan the exact files being uploaded for API keys, access tokens, passwords, private keys, and other secrets. Resolve any findings before uploading and avoid reproducing secret values in logs or reports. After publishing, check the destination copy when accessible.
+## Project layout
+
+- `dist/index.html` is the portfolio homepage. `dist/showreel.html` is the project showreel. Both are standalone HTML files with inline CSS and JavaScript. There is no install or build step.
+- In the wider Windows workspace, the root copies of `index.html` and `showreel.html` are mirrored under `sites/jeroen-elsen-portfolio/dist/`. When both copies are present, check for differences before editing and carry the intended changes into both. The `dist/` copies are the ones published to GitHub.
+
+## Editing and preview
+
+- Follow the existing visual style and keep links between the pages relative. Preserve keyboard focus, the skip link, and reduced-motion support when editing related markup or styles.
+- Open `dist/index.html` in a browser and follow the showreel link and the links back to the homepage. For layout changes, check a narrow mobile viewport and a desktop viewport. For interactive changes, exercise the affected controls with the keyboard. If the chatbot changes, check its FAQ fallback and test the on-device path when available.
+
+## Publishing
+
+- Before publishing or updating any document, webpage, or other artifact, scan the exact files being uploaded for API keys, access tokens, passwords, private keys, and other secrets. Resolve any findings before uploading and avoid reproducing secret values in logs or reports. After publishing, check the destination copy when accessible.
+- Keep credentials out of browser code and static assets. Check the staged file list for local drafts, source materials, and other files outside the intended release.
+- Publishing files to the private GitHub repository and deploying the public website are separate actions.
