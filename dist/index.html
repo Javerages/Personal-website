@@ -348,12 +348,21 @@
 
       async function getSession() {
         if (!window.isSecureContext) {
+          console.info('[Portfolio chatbot] Prompt API availability: unavailable (insecure context).');
           throw new Error('Open the site from localhost or HTTPS to use Chrome’s local AI.');
         }
         if (!('LanguageModel' in window) || typeof LanguageModel.availability !== 'function') {
+          console.info('[Portfolio chatbot] Prompt API availability: unavailable (API not exposed in this browser/profile).');
           throw new Error('This browser does not expose Chrome’s built-in Prompt API. Open this page in a supported desktop version of Chrome to use the local chatbot.');
         }
-        const availability = await LanguageModel.availability(apiOptions);
+        let availability;
+        try {
+          availability = await LanguageModel.availability(apiOptions);
+          console.info('[Portfolio chatbot] Prompt API availability:', availability);
+        } catch (error) {
+          console.error('[Portfolio chatbot] Prompt API availability check failed:', error);
+          throw error;
+        }
         if (availability === 'unavailable') throw new Error('Chrome reports that its on-device model is unavailable in this browser profile.');
         status.textContent = availability === 'available' ? 'Local AI ready' : 'Preparing Chrome’s on-device model…';
         const portfolioFacts = document.querySelector('main').innerText;
