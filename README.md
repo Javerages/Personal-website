@@ -2,6 +2,7 @@
 
 A static website about Jeroen Elsen's work in facilitation and project leadership.
 
+- [GitHub Pages site](https://javerages.github.io/Personal-website/) (default URL, deployment unverified)
 - [Portfolio homepage](dist/index.html)
 - [Project showreel](dist/showreel.html)
 
