@@ -39,7 +39,7 @@
     .button:hover { color:white; background:#244a37; }
     .button.ghost { color:var(--ink); background:transparent; border:1px solid var(--line); }
     .section { padding:76px 0; border-top:1px solid var(--line); }
-    .section-head { display:grid; grid-template-columns:1fr 2fr; gap:30px; margin-bottom:42px; }
+    .section-head { display:grid; grid-template-columns:1fr; gap:12px; margin-bottom:34px; }
     .section-index { color:var(--green); font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
     h2 { margin:0; font-size:clamp(31px,4vw,50px); line-height:1.08; letter-spacing:-.055em; font-weight:550; }
     .section-note { max-width:610px; margin:12px 0 0; color:var(--muted); font-size:14px; }
@@ -146,6 +146,8 @@
     .principles-quotes li { color:var(--green); font-family:var(--serif); font-size:clamp(16px,1.7vw,20px); font-style:italic; line-height:1.45; }
     .principles-quotes .attribution { display:block; margin-top:5px; color:var(--muted); font:normal 11px var(--sans); }
     @media(max-width:760px) { .principles-quotes ul { grid-template-columns:1fr; } }
+      #skills .section-head { grid-template-columns:1fr 2fr; gap:30px; }
+    @media(max-width:760px) { #skills .section-head { grid-template-columns:1fr; gap:15px; } }
   </style>
 </head>
 <body>
